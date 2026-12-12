@@ -1,0 +1,10 @@
+{
+  "name": "redgeo-monitor-precipitaciones",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Monitor automático de precipitación observada a partir del Informe Nacional de Precipitación Reciente de MeteoChile.",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
